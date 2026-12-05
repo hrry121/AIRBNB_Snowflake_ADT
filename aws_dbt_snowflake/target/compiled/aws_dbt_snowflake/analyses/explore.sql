@@ -1,1 +1,0 @@
-select * from AIRBNB.bronze.bronze_listings
