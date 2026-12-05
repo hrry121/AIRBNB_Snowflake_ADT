@@ -156,6 +156,15 @@ The Gold layer contains two major analytical data models:
 - Explored deriving dimensional structures from the consolidated OBT.
 - Understood how Star Schema supports analytical queries and reporting.
 
+#### dbt Materializations – Ephemeral Models
+
+Explored different dbt materialization strategies, including Ephemeral materialization.
+
+- Understood how ephemeral models are used for intermediate transformations.
+- Learned that ephemeral models do not create physical tables or views in Snowflake.
+- Used the `ephemeral` materialization concept to understand how dbt incorporates intermediate model logic into downstream models as Common Table Expressions (CTEs).
+- Explored how ephemeral models help organize reusable transformation logic without creating additional database objects.
+
 ### Step 6: Metadata-Driven Pipeline
 
 Explored the concept of metadata-driven data pipelines and the role of metadata in managing data processing.
@@ -245,3 +254,7 @@ By implementing both One Big Table and Star Schema approaches, along with explor
 **Technologies:** AWS S3 | AWS IAM | Snowflake | dbt | SQL | Jinja | GitHub | Antigravity IDE
 
 **Domain:** Data Engineering | Cloud Data Warehousing | Data Transformation | Data Modeling
+
+<img width="1522" height="777" alt="Screenshot 2026-11-29 211415" src="https://github.com/user-attachments/assets/2e2a0726-4219-4941-967c-99d055db081e" />
+<img width="1542" height="730" alt="Screenshot 2026-11-29 212730" src="https://github.com/user-attachments/assets/d7226e2f-006b-4c93-bb21-c5039dff37b4" />
+
